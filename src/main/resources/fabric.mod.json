@@ -1,9 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "hasssen6",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "حسين",
 	"authors": [
 		"Me!"
 	],
@@ -11,28 +10,23 @@
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"license": "MIT",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.example.hasssen6.YjSword",
+			"com.example.hasssen6.LuckyBlock"
 		],
 		"client": [
-			"com.example.client.ExampleModClient"
+			"com.example.hasssen6.client.YjSwordClient",
+			"com.example.hasssen6.client.LuckyBlockClient"
 		]
 	},
-	"mixins": [
-		"modid.mixins.json",
-		{
-			"config": "modid.client.mixins.json",
-			"environment": "client"
-		}
-	],
+	"mixins": [],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.4.1",
-		"java": ">=25",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
 		"fabric-api": "*"
 	}
 }
